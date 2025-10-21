@@ -1,4 +1,3 @@
-
 ## Overview
 
 BillFi is a decentralized invoice financing marketplace built on the Stacks blockchain using Clarity smart contracts. It enables Small and Medium Enterprises (SMEs) to sell their unpaid invoices to investors for immediate liquidity, while providing investors with opportunities to earn returns by purchasing these invoices at a discount.
